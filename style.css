@@ -72,6 +72,7 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:4px}
 footer .own{line-height:1.6}
 footer .own a{color:var(--ink);text-underline-offset:3px}
 footer .tm{margin-top:24px;max-width:75ch;font-size:14px}
+footer .tm+.tm{margin-top:6px}
 
 /* legal pages */
 .docsky{background:linear-gradient(180deg,#C4D5F6 0%,#E2DFF2 55%,var(--bg) 100%)}
